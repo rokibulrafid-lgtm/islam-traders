@@ -1,0 +1,28 @@
+{
+  "name": "ms-islam-traders",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "server": "tsx server.ts",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "latest",
+    "lucide-react": "latest",
+    "recharts": "latest",
+    "motion": "latest",
+    "firebase": "latest",
+    "express": "latest",
+    "cors": "latest"
+  },
+  "devDependencies": {
+    "tsx": "latest"
+  }
+}
